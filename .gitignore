@@ -1,0 +1,9 @@
+﻿*
+!*/
+!version_classique/
+!version_classique/**
+!version_mvc/
+!version_mvc/**
+**/build/
+**/.dart_tool/
+**/.idea/
